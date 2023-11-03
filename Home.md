@@ -10,4 +10,4 @@ Welcome to the softwaredocumentationwriting2 wiki!
 --- | --- | ---
 | riff raff | col2 text | riff raff |
 
-[pooja.ghosh.me@hotmail.com](mailto: pooja.ghosh.me@gmail.com)
+[pooja.ghosh.me@hotmail.com](mailto:pooja.ghosh.me@gmail.com)
